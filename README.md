@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Wayne Wu 👋
 
-<!--
-**Wayne-wsw/Wayne-wsw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a graduate student interested in Embedded AI, Underwater Robotics, Computer Vision, and Edge Deployment.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Underwater charging port detection and pose estimation
+- Lightweight computer vision models for edge devices
+- Jetson / AM67A edge AI deployment
+- Mathematical modeling and optimization
+
+## Projects
+
+- TI C2000 NPU motor acoustic monitoring
+- Underwater robot charging port recognition
+- Mathematical modeling notes
+
+## Technical Stack
+
+Python, C/C++, MATLAB, OpenCV, PyTorch, YOLO, ONNX, TensorRT, TI C2000, Jetson, AM67A
+
+## Long-term Direction
+
+Embedded AI + Edge Perception + Underwater Robotics
